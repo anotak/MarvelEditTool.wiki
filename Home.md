@@ -5,4 +5,4 @@ Welcome to the MarvelEditTool wiki!
 * 00_21 PlayAnimation(unk1,unk2,unk3,unk4,animationType,animationId,unk7f,unk8)
 
 ## Group 01 (Physics?/Movement?)
-* 00_21 ApplyForce(unk1,unk1,xVelocity,yVelocity?)
+* 01_A6 ApplyForce(unk1,unk1,xVelocity,yVelocity?)
